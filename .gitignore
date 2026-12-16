@@ -8,3 +8,7 @@ dist/
 *.pt
 third-party/
 samples/*.jpg
+
+# local only
+experiments/
+build-command.txt

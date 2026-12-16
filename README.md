@@ -23,7 +23,3 @@ OCR needs Tesseract at `C:\Tesseract-OCR\tesseract.exe`. Without it, enter Tmin 
 ## Limitations
 - Temperatures are estimated from pixel brightness, not read from the camera's radiometric data.
 - OCR assumes the scale shows one decimal place, as in `22.3`. Check the values it fills in.
-
-## Other folders
-- `experiments/`: earlier versions and test scripts. Some contain old hardcoded paths.
-
